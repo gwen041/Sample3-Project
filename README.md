@@ -1,0 +1,1 @@
+tinuturuan pa ko ng baby ko wait
